@@ -1,4 +1,7 @@
 ## Hi there 👋
+- For donations and payment for my any services:
+  - Monero (XMR) : ```8ByXyTfd5wWMpNEAzidGnY8Xwj926baxEWYTJMCAoUaSj61makM56iXHe1QsaSiTikJ5AMaPCkn5VhxBZRaLXvj8Ax81fcx```
+  - Zcash (ZEC) Ironwood : ```u1xmedknmlddpgxnk6qzzprevsg45jkm3yd75e7xrd2v204mgepe3rpzgdhtg2q6sxwm55skw36s0cvfre7x6se5je5f64xpd0mcq9agv6```
 
 ### 👋 I use Arch, btw.
 
