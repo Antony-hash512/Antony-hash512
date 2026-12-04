@@ -1,7 +1,4 @@
 ## Hi there 👋
-- For donations and payment for my any services:
-  - Monero (XMR) : ```8ByXyTfd5wWMpNEAzidGnY8Xwj926baxEWYTJMCAoUaSj61makM56iXHe1QsaSiTikJ5AMaPCkn5VhxBZRaLXvj8Ax81fcx```
-  - Zcash (ZEC) Ironwood : ```u1xmedknmlddpgxnk6qzzprevsg45jkm3yd75e7xrd2v204mgepe3rpzgdhtg2q6sxwm55skw36s0cvfre7x6se5je5f64xpd0mcq9agv6```
 
 ### 👋 I use Arch, btw.
 
@@ -36,6 +33,12 @@
 <!--![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ВАШ_НИК&show_icons=true&theme=dark)-->
 
 [![My Skills](https://skillicons.dev/icons?i=obsidian,regex,linux,arch,kali,mint,ubuntu,debian,nix,vim,neovim,vscode,bash,py,lua,rust,cs,cpp,c,git,github,gitlab,svg,blender,godot,haxe,haxeflixel,bevy,unity,unreal,docker,kubernetes,html,css,js,ts,nodejs,nginx,sqlite,qt,gtk,raspberrypi,arduino,androidstudio,selenium)](https://skillicons.dev)
+
+### My wallets
+  - Monero (XMR) : ```8ByXyTfd5wWMpNEAzidGnY8Xwj926baxEWYTJMCAoUaSj61makM56iXHe1QsaSiTikJ5AMaPCkn5VhxBZRaLXvj8Ax81fcx```
+  - Zcash (ZEC) Ironwood : ```u1xmedknmlddpgxnk6qzzprevsg45jkm3yd75e7xrd2v204mgepe3rpzgdhtg2q6sxwm55skw36s0cvfre7x6se5je5f64xpd0mcq9agv6```
+
+
 <!--
 ### Scripts
 Почему fish-скрипт [update_addons_with.fish](update_addons_with.fish) круче встроенного обновления [ComfyUI](https://github.com/comfyanonymous/ComfyUI)?
